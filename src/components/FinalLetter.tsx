@@ -198,133 +198,27 @@ export function FinalLetter({ onClose }: FinalLetterProps) {
           <div className="space-y-5 text-[14px] leading-[1.95] text-[#895b76] sm:text-[15px]">
 
             <p>
-              Se você está lendo essa carta, significa que conseguiu
-              completar todas as fases da nossa aventura. Passou por
-              cada desafio, encontrou cada surpresa, conquistou todos
-              os tokens e chegou até aqui. E, sinceramente, eu espero
-              que tenha se divertido bastante durante todo esse
-              caminho, porque preparei cada pedacinho disso pensando
-              em você.
+              Oieee meu amorzinho, se vcc tá lendo a cartinha, quer dizer que você conseguiu completar todas as fases. Espero que vcc tenha se divertido amor, veio essa ideia na minha cabeça em fazer uma coisa diferente pra vc. Talvez tenha ficado simples, mais pelo menos foi bem divertido fazer.
             </p>
 
             <p>
-              Talvez você tenha percebido que essa não é uma aventura
-              qualquer. Cada jogo, cada personagem, cada detalhe e
-              cada pequena surpresa foram colocados aqui com muito
-              carinho. Eu queria fazer algo diferente, algo que não
-              fosse simplesmente entregar um presente, mas criar uma
-              experiência que você pudesse aproveitar, descobrir e
-              guardar como uma lembrança nossa.
+              Esse é o meu presentinho pra vcc por a gente tá completando 2.10 amorzinho, euu tô tão felizinho mdss, você não tem ideia do quão feliz eu tô por a gente tá comemorando mais um mês, bem juntinhos, se amando muito, criando boas memórias e vivendo momentos incríveis ao lado do outro. Saiba que tudo isso significa muito pra mimmm, de verdade mesmo, cada momento que eu gasto me dedicando a você, vale a pena cada segundo.
             </p>
 
             <p>
-              E agora que chegamos ao final, eu queria aproveitar esse
-              espacinho para falar algumas coisas que talvez eu não
-              consiga expressar tão bem no dia a dia. Às vezes, por
-              mais que a gente queira demonstrar tudo o que sente,
-              parece que as palavras nunca são suficientes. Mesmo
-              assim, eu vou tentar, porque você merece saber o quanto
-              é especial para mim.
+              Eu fico tão feliz por a gente sempre ter um ao outro amorzinho, ter você na minha vida melhora qualquer momento de dor, tristeza, dúvidas, incertezas, porque mesmo passando por um momento ruim, eu sei que no final sempre dará tudo certo pq você tá lá comigo, e nunca contra mim e apontando o que tá dando errado, mais sim me dizendo como fazer dar certo. E eu sou muito grato a você por ser essa pessoa incrível pra mim, na qual eu possa contar sempre, ter ao meu lado para rir, chorar, desabafar, ficar bravo com futebol, irritado com coisas bestas e vc dando risada de mim. Saiba que por mais que as vezes esse sentimentos ruins tomem conta de mim as vezes, nunca serão maiores que o amor e a felicidade que eu sinto por estar com vcc.
             </p>
 
             <p>
-              Desde que você entrou na minha vida, muita coisa ganhou
-              um significado diferente. Os momentos simples passaram
-              a ter um valor enorme: nossas conversas, nossas
-              brincadeiras, nossas risadas, nossas pequenas
-              implicâncias, os momentos em que ficamos juntinhos e
-              até aquelas situações bobas que talvez ninguém mais
-              entendesse. São justamente essas coisas que fazem a
-              nossa história ser tão nossa.
+              Logo logo já estaremos completando 3 aninhos juntos amor, tá passando muito rápido, a gnt tá crescendo junto, tem noção do quão legal é isso?? Estamos virando homem e mulher juntos, criando maturidade para começar a viver a vida real. Em um mundo onde todo mundo da nossa idade só pensa em bebida, festa, trair, coisas fúteis, a gente está planejando nosso futuro juntinhos, conquistando coisas incríveis e ficando feliz com o simples. Eu espero muito que muitas coisas boas aconteçam com a gente ainda, para que possamos dar orgulho para a gente mesmo, e olhar para trás e perceber que tudo valeu a pena.
             </p>
 
             <p>
-              Eu gosto de pensar em todas as lembranças que já
-              construímos. Em tudo aquilo que vivemos, nas coisas que
-              aprendemos um com o outro e em cada momento que ainda
-              vamos ter pela frente. Não quero que a nossa história
-              seja feita apenas de grandes acontecimentos. Quero
-              também todos os dias comuns, as conversas sem assunto,
-              os passeios simples, as risadas inesperadas e os
-              pequenos momentos que acabam se tornando inesquecíveis.
-            </p>
-
-            <p>
-              Quero que você saiba que admiro muitas coisas em você.
-              Seu jeitinho, sua personalidade, suas manias, suas
-              qualidades e até aquelas coisinhas que você talvez nem
-              perceba que faz. Gosto de conhecer cada detalhe seu,
-              descobrir coisas novas sobre você e continuar tendo
-              motivos para me apaixonar ainda mais pela pessoa que
-              você é.
-            </p>
-
-            <p>
-              Obrigado por fazer parte da minha vida, por dividir
-              tantos momentos comigo e por construir essa história ao
-              meu lado. Obrigado pelas conversas, pelo carinho, pela
-              paciência, pelas risadas e por todas as lembranças que
-              já tenho para guardar. Eu sei que nenhum relacionamento
-              é feito de dias perfeitos, mas acredito que o mais
-              bonito é poder continuar escolhendo cuidar um do outro,
-              aprender juntos e fazer dar certo.
-            </p>
-
-            <p>
-              Se em algum momento eu não conseguir demonstrar tudo
-              isso da maneira que você merece, espero que esta carta
-              sirva como um lembrete: você é muito importante para
-              mim. Eu quero continuar criando memórias com você,
-              comemorando suas conquistas, apoiando seus sonhos,
-              compartilhando minhas alegrias e estando presente nos
-              momentos em que você precisar.
-            </p>
-
-            <p>
-              E olha só: foram tantas fases para chegar até aqui,
-              tantos desafios e tantos tokens, mas existe uma coisa
-              que nenhum jogo conseguiria representar completamente:
-              tudo o que eu sinto por você. Não existe pontuação,
-              prêmio ou fase secreta que consiga medir o carinho que
-              tenho pela nossa história.
-            </p>
-
-            <p>
-              Eu espero que, quando você lembrar desta aventura,
-              lembre também que por trás de cada detalhe existe
-              alguém que quis preparar algo especial para você.
-              Alguém que pensou em como deixar seu dia mais feliz e
-              que queria ver você chegando até esta última surpresa.
-            </p>
-
-            <p>
-              Que a gente ainda tenha muitos meses, muitos anos,
-              muitas histórias, muitos planos e incontáveis motivos
-              para sorrir. Que nunca faltem carinho, respeito,
-              companheirismo, sinceridade e vontade de continuar
-              construindo algo bonito juntos.
-            </p>
-
-            <p>
-              Eu escolheria viver novamente muitos dos nossos
-              momentos, inclusive aqueles mais simples, porque são
-              eles que formam a nossa história. E, se depender de
-              mim, ainda teremos muitas páginas para escrever.
-            </p>
-
-            <p>
-              Por isso, não considere esta carta como o fim da nossa
-              aventura. Ela é só o encerramento de um joguinho que
-              preparei para você. A nossa história continua fora da
-              tela, nos nossos dias, nas nossas conversas e em tudo
-              aquilo que ainda vamos viver.
+              Nesses quase 3 anos, eu aprendi tanta coisa com vcc amor, percebi que a vida é feita de fases, algumas muito mais difíceis que as outras, algumas parecendo quase impossíveis de passar, porém, são apenas fases, a gente agora temos mais noção de como lidar com isso, e saiba que mesmo que as vezes parece que não tem saída, a gente sempre vai conseguir passar por isso, pois temos um ao outro, e nunca soltaremos nossas mãos independente do que acontece, essa é a minha promessa pra vcc amor, eu nunca vou desistir já gente por nada nesse mundo, seja o que for, eu estarei sempre com você.
             </p>
 
             <p className="pt-2 font-bold text-pink-600">
-              Eu te amo muito, Ninha. Obrigado por ser você e por
-              fazer parte da minha história. Que esse seja apenas
-              mais um de tantos momentos especiais que ainda vamos
-              colecionar.
+              Eu tô muitoo feliz de verdade amor, você não tem ideiaa, tava tão ansioso pra te entregar isso, sei que demorei um pouquinho mais agora você tá lendo seu presentinho amor, eu espero muito que você tenha gostado amor, talvez o textinho tenha ficado não tão grande, mais saiba que eu escrevi de coração, espero que tenha gostado da sua mini aventura para ler a cartinha amor, eu ainda vou fzr muito mais coisinhas assim pra você, quero que saiba que euuu te amooo infinitamente e que ter feito esse presentinho pra vcc foi muito bommm, pois em todo momento que eu fazia, eu ficava ansioso pra que voce visse, então acho que é isso amorzinho, feliz 2.10 pra gente minha gatinha, EUUU TEEEE AMOOOO MUITOOOOO MUITOOOOO MUITOOOOO MIANH PRINCESINHA, PARABENS PRA GNTT, EUU TEEE AMOOO MAIS QUE TUDO NESSA VIDA MEU AMOR, CHEGA LOGO 3 ANINHOS😭😭🙌💜
             </p>
           </div>
 
