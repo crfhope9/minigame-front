@@ -132,9 +132,9 @@ export default function App() {
           </p>
 
           <h1 className="text-3xl font-black leading-tight text-[#c64e88] sm:text-5xl">
-            Aventura até o
+            Aventura até a
             <br />
-            Coração da Ninha
+            Cartinha secreta
           </h1>
 
           <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-[#925b78] sm:text-base">
