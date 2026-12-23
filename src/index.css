@@ -1,0 +1,105 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: "Nunito", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  color: #75465e;
+  background: #fff5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Melhor experiência em telas pequenas */
+@media (max-width: 480px) {
+  body {
+    font-size: 15px;
+  }
+
+  button {
+    min-height: 44px;
+  }
+}
+
+/* Respeitar preferência por menos animações */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* Twemoji */
+.emoji-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.emoji-wrapper img.emoji {
+  width: 1.4em;
+  height: 1.4em;
+  display: inline-block;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+/* Emojis maiores */
+.emoji-large img.emoji {
+  width: 2.5em;
+  height: 2.5em;
+}
+
+/* Emojis pequenos */
+.emoji-small img.emoji {
+  width: 1em;
+  height: 1em;
+}
