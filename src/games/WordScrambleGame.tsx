@@ -20,14 +20,37 @@ interface WordScrambleGameProps {
 
 const WORDS = [
   { word: "AMOR", hint: "A base da nossa relação.", emoji: "💗" },
-  { word: "SORRISO", hint: "Outra coisa brilhante em vc alem dos seus olhos.", emoji: "😊" },
+  {
+    word: "SORRISO",
+    hint: "Outra coisa brilhante em vc alem dos seus olhos.",
+    emoji: "😊",
+  },
   { word: "CARINHO", hint: "Nois dois amamos.", emoji: "🥰" },
   { word: "SAUDADE", hint: "O que eu sinto todo dia sem vc.", emoji: "💌" },
-  { word: "PARCERIA", hint: "Algo que sempre terá no nosso relacionamento.", emoji: "🤝" },
-  { word: "ALEGRIA", hint: "O que eu sinto por a gente ser o casal mais feliz do mundo", emoji: "🌸" },
+  {
+    word: "PARCERIA",
+    hint: "Algo que sempre terá no nosso relacionamento.",
+    emoji: "🤝",
+  },
+  {
+    word: "ALEGRIA",
+    hint: "O que eu sinto por a gente ser o casal mais feliz do mundo",
+    emoji: "🌸",
+  },
   { word: "PERFEITA", hint: "A palavra que te define.", emoji: "🫶" },
-  { word: "ETERNIDADE", hint: "O tempo que nosso amor vai durar.", emoji: "✨" },
+  {
+    word: "ETERNIDADE",
+    hint: "O tempo que nosso amor vai durar.",
+    emoji: "✨",
+  },
 ];
+
+type Letter = {
+  id: number;
+  letter: string;
+};
+
+type Feedback = "correct" | "wrong" | null;
 
 function normalize(value: string) {
   return value
@@ -37,7 +60,7 @@ function normalize(value: string) {
     .trim();
 }
 
-function shuffleLetters(word: string) {
+function shuffleLetters(word: string): Letter[] {
   const letters = word.split("");
 
   for (let i = letters.length - 1; i > 0; i--) {
@@ -57,30 +80,38 @@ function shuffleLetters(word: string) {
 
 export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
   const [round, setRound] = useState(0);
-  const [letters, setLetters] = useState(() =>
+  const [letters, setLetters] = useState<Letter[]>(() =>
     shuffleLetters(WORDS[0].word)
   );
   const [selected, setSelected] = useState<number[]>([]);
-  const [feedback, setFeedback] = useState<"correct" | "wrong" | null>(null);
+  const [feedback, setFeedback] = useState<Feedback>(null);
   const [showHint, setShowHint] = useState(false);
   const [locked, setLocked] = useState(false);
   const [completed, setCompleted] = useState(false);
 
-  const timerRef = useRef<number | null>(null);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const current = WORDS[round];
 
   const answer = selected
-    .map((id) => letters.find((letter) => letter.id === id)?.letter ?? "")
+    .map(
+      (id) =>
+        letters.find((letter) => letter.id === id)?.letter ?? ""
+    )
     .join("");
 
   const progress = ((round + (completed ? 1 : 0)) / WORDS.length) * 100;
 
+  function clearGameTimer() {
+    if (timerRef.current !== null) {
+      clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
+  }
+
   useEffect(() => {
     return () => {
-      if (timerRef.current !== null) {
-        window.clearTimeout(timerRef.current);
-      }
+      clearGameTimer();
     };
   }, []);
 
@@ -101,11 +132,15 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
   function checkAnswer() {
     if (locked || selected.length !== current.word.length) return;
 
+    clearGameTimer();
+
     if (normalize(answer) === normalize(current.word)) {
       setFeedback("correct");
       setLocked(true);
 
-      timerRef.current = window.setTimeout(() => {
+      timerRef.current = setTimeout(() => {
+        timerRef.current = null;
+
         if (round === WORDS.length - 1) {
           setCompleted(true);
           return;
@@ -123,14 +158,13 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
     } else {
       setFeedback("wrong");
 
-      timerRef.current = window.setTimeout(() => {
+      timerRef.current = setTimeout(() => {
+        timerRef.current = null;
         setSelected([]);
         setFeedback(null);
       }, 850);
     }
   }
-
-
 
   if (completed) {
     return (
@@ -140,7 +174,7 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
         className="relative mx-auto space-y-5 overflow-hidden rounded-[2rem] border-2 border-green-200 bg-gradient-to-br from-green-50 via-emerald-50 to-cyan-50 p-6 text-center shadow-[0_12px_35px_rgba(34,197,94,0.12)]"
       >
         <div className="pointer-events-none absolute -right-5 -top-5 text-8xl opacity-10">
-          <span>🐸</span>
+          🐸
         </div>
 
         <motion.img
@@ -183,7 +217,9 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
             <p className="text-[10px] font-black uppercase tracking-widest text-green-500">
               Recompensa
             </p>
-            <p className="font-black text-green-700">Diamante conquistado!</p>
+            <p className="font-black text-green-700">
+              Diamante conquistado!
+            </p>
           </div>
         </div>
 
@@ -201,7 +237,6 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
 
   return (
     <div className="relative mx-auto w-full space-y-5 overflow-hidden rounded-[2rem] border-2 border-green-200 bg-gradient-to-b from-[#f4fff5] via-white to-[#edfff8] p-4 shadow-[0_12px_40px_rgba(34,197,94,0.10)] sm:p-6">
-
       {/* Decoração do lago */}
       <div className="pointer-events-none absolute -right-6 -top-6 text-8xl opacity-[0.08]">
         🐸
@@ -222,10 +257,7 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
       {/* Cabeçalho */}
       <header className="relative space-y-2 text-center">
         <motion.div
-          animate={{
-            y: [0, -6, 0],
-            rotate: [-4, 4, -4],
-          }}
+          animate={{ y: [0, -6, 0], rotate: [-4, 4, -4] }}
           transition={{ duration: 3, repeat: Infinity }}
           className="mx-auto flex h-24 w-24 items-center justify-center rounded-[2rem] border-2 border-green-200 bg-white shadow-[0_6px_20px_rgba(34,197,94,0.13)]"
         >
@@ -280,9 +312,7 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
             <motion.div
               key={item.word}
               animate={
-                index === round
-                  ? { scale: [1, 1.25, 1] }
-                  : { scale: 1 }
+                index === round ? { scale: [1, 1.25, 1] } : { scale: 1 }
               }
               className={`h-3 w-3 rounded-full border ${
                 index < round

@@ -21,7 +21,7 @@ const QUESTIONS = [
     question: "Quem fica mais tempo sem tomar banho???",
     options: [
       "Ninha, óbvio",
-      "Teteu, óbvio (to de olho se vc marcar essa heimmmm) ",
+      "Teteu, óbvio (to de olho se vc marcar essa heimmmm)",
       "Os dois são fedidos",
       "Os dois são bem limpinhos",
     ],
@@ -34,7 +34,7 @@ const QUESTIONS = [
       "Meu sorriso",
       "Meus olhos",
       "... hehehe",
-      "Meu pé (não entendi a risada",
+      "Meu pé (não entendi a risada)",
       "Nenhuma pq vc me acha feio",
       "Todas meu amor, vc é perfeito!!!!!",
     ],
@@ -116,8 +116,7 @@ export function QuizGame({ onComplete }: QuizGameProps) {
 
   return (
     <div className="relative overflow-hidden rounded-[2rem] border-2 border-pink-200 bg-gradient-to-b from-[#fffafd] via-[#fff4f8] to-[#fff0f5] p-4 shadow-[0_15px_45px_rgba(244,114,182,0.15)] sm:p-6">
-
-      {/* Decorações do jardim */}
+      {/* Decorações */}
       <div className="pointer-events-none absolute -right-5 -top-5 text-8xl opacity-[0.09]">
         <Emoji>🌸</Emoji>
       </div>
@@ -139,10 +138,7 @@ export function QuizGame({ onComplete }: QuizGameProps) {
           {/* Cabeçalho */}
           <header className="relative space-y-3 text-center">
             <motion.div
-              animate={{
-                y: [0, -6, 0],
-                rotate: [-3, 3, -3],
-              }}
+              animate={{ y: [0, -6, 0], rotate: [-3, 3, -3] }}
               transition={{
                 duration: 3,
                 repeat: Infinity,
@@ -202,7 +198,7 @@ export function QuizGame({ onComplete }: QuizGameProps) {
             </div>
           </div>
 
-          {/* Pergunta e alternativas */}
+          {/* Perguntas */}
           <AnimatePresence mode="wait">
             <motion.div
               key={currentQuestion}
@@ -212,7 +208,6 @@ export function QuizGame({ onComplete }: QuizGameProps) {
               transition={{ duration: 0.25 }}
               className="relative mt-6 space-y-4"
             >
-              {/* Cartão da pergunta */}
               <div className="relative overflow-hidden rounded-[1.7rem] border-2 border-pink-100 bg-white p-5 text-center shadow-sm">
                 <div className="absolute right-3 top-3 text-pink-200">
                   <Flower2 size={20} />
@@ -244,11 +239,9 @@ export function QuizGame({ onComplete }: QuizGameProps) {
                     "border-pink-100 bg-white text-pink-700 hover:border-pink-300 hover:bg-pink-50";
 
                   if (answered && isCorrect) {
-                    style =
-                      "border-green-300 bg-green-50 text-green-700";
+                    style = "border-green-300 bg-green-50 text-green-700";
                   } else if (answered && isSelected && !isCorrect) {
-                    style =
-                      "border-red-200 bg-red-50 text-red-600";
+                    style = "border-red-200 bg-red-50 text-red-600";
                   } else if (isSelected) {
                     style =
                       "border-pink-400 bg-pink-100 text-pink-700 shadow-[0_4px_15px_rgba(244,114,182,0.12)]";
@@ -327,7 +320,7 @@ export function QuizGame({ onComplete }: QuizGameProps) {
             )}
           </AnimatePresence>
 
-          {/* Botão */}
+          {/* Botões */}
           <div className="relative mt-5">
             {!answered ? (
               <button
@@ -366,10 +359,7 @@ export function QuizGame({ onComplete }: QuizGameProps) {
           className="relative space-y-5 py-5 text-center"
         >
           <motion.div
-            animate={{
-              y: [0, -6, 0],
-              rotate: [-3, 3, -3],
-            }}
+            animate={{ y: [0, -6, 0], rotate: [-3, 3, -3] }}
             transition={{ duration: 3, repeat: Infinity }}
             className="mx-auto flex h-32 w-32 items-center justify-center rounded-[2.2rem] border-2 border-pink-200 bg-white shadow-[0_8px_25px_rgba(244,114,182,0.15)]"
           >
