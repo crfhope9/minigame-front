@@ -130,19 +130,7 @@ export function WordScrambleGame({ onComplete }: WordScrambleGameProps) {
     }
   }
 
-  function resetGame() {
-    if (timerRef.current !== null) {
-      window.clearTimeout(timerRef.current);
-    }
 
-    setRound(0);
-    setLetters(shuffleLetters(WORDS[0].word));
-    setSelected([]);
-    setFeedback(null);
-    setShowHint(false);
-    setLocked(false);
-    setCompleted(false);
-  }
 
   if (completed) {
     return (

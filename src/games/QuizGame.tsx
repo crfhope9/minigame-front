@@ -9,7 +9,6 @@ import {
   Heart,
   Flower2,
   RotateCcw,
-  Rabbit,
 } from "lucide-react";
 import { Emoji } from "../components/Emoji";
 
